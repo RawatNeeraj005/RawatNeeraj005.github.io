@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+# Next.js build output
+.next/
+out/
+# misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+.env*.local
+.vercel
+.venv/
