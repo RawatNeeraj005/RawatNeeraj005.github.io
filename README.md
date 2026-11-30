@@ -1,6 +1,6 @@
 # Portfolio Website
 
-Personal portfolio site for a Senior Analytics Engineer (Microsoft Fabric, Power BI, Tableau, Looker, SQL, Python). It is a statically exported Next.js site deployed to GitHub Pages at `https://rawatneeraj005.github.io/portfolio-website/`.
+Personal portfolio site for a Senior Analytics Engineer (Microsoft Fabric, Power BI, Tableau, Looker, SQL, Python). It is a statically exported Next.js site deployed to GitHub Pages at `https://rawatneeraj005.github.io/`.
 
 The projects the site describes are portfolio reference implementations built on public Kaggle datasets, each in its own repository with a small seeded synthetic sample. Impact statements on the site are decisions the solutions enable and clearly labelled target outcomes, not measured results.
 
@@ -57,7 +57,7 @@ Requires Node.js 20 or later.
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000/portfolio-website
+npm run dev        # http://localhost:3000
 npm run lint
 npm run typecheck
 npm run build      # static export to out/
@@ -74,14 +74,14 @@ To preview the static build locally, serve `out/` under the base path, for examp
 
 ## Deploy to GitHub Pages
 
-1. Create a public repository named `portfolio-website` and push this folder to the `main` branch.
+1. Create a public repository named `<username>.github.io` (here `RawatNeeraj005.github.io`) and push this folder to the `main` branch.
 2. In the repository go to **Settings -> Pages -> Build and deployment -> Source: GitHub Actions**.
 3. Push to `main` (or run the workflow manually). `.github/workflows/deploy.yml` installs with `npm ci`, builds with `npm run build`, adds `.nojekyll`, and publishes `out/` with `actions/upload-pages-artifact` and `actions/deploy-pages`.
-4. The site is served at `https://rawatneeraj005.github.io/portfolio-website/`.
+4. The site is served at `https://rawatneeraj005.github.io/`.
 
 ### Base path and custom domains
 
-The base path comes from `NEXT_PUBLIC_BASE_PATH` (default `/portfolio-website`, set in `next.config.mjs` and the workflow).
+The base path comes from `NEXT_PUBLIC_BASE_PATH` (empty for a user site; set it to `/<repo-name>` in `next.config.mjs` and the workflow if you deploy as a project site).
 
 - **Repository named differently:** set `NEXT_PUBLIC_BASE_PATH` in the workflow to `/<repo-name>`.
 - **Custom domain or a `<user>.github.io` repository:** set `NEXT_PUBLIC_BASE_PATH: ""` in the workflow, add a `public/CNAME` file containing your domain, and configure the domain under Settings -> Pages. Add the DNS records GitHub documents for Pages and enable "Enforce HTTPS" once the certificate is issued.

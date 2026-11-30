@@ -15,7 +15,7 @@ export const site = {
   email: 'neerajr.005@gmail.com',
   location: 'Chandigarh, India',
   /** Public URL of the deployed site (used in metadata only). */
-  siteUrl: 'https://rawatneeraj005.github.io/portfolio-website/',
+  siteUrl: 'https://rawatneeraj005.github.io/',
   yearsOfExperience: '8+',
 };
 
