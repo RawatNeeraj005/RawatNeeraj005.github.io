@@ -4,7 +4,7 @@
  * codebase hardcodes your name, handles or contact details.
  */
 export const site = {
-  name: '[YOUR NAME]',
+  name: 'Neeraj Rawat',
   title: 'Senior Analytics Engineer',
   tagline: 'Microsoft Fabric, Power BI, Tableau and Looker - from raw data to executive decisions.',
   description:
@@ -12,7 +12,7 @@ export const site = {
   githubUsername: 'RawatNeeraj005',
   linkedinUrl: '[LINKEDIN_URL]',
   email: '[EMAIL]',
-  location: '[LOCATION]',
+  location: 'Chandigarh, India',
   /** Public URL of the deployed site (used in metadata only). */
   siteUrl: 'https://rawatneeraj005.github.io/portfolio-website/',
   yearsOfExperience: '8+',
