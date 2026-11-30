@@ -4,9 +4,9 @@ title: "About"
 
 ## Professional Summary
 
-I am an Analytics Engineer and BI professional with more than eight years of experience building the data and reporting that businesses use to run themselves. My work covers the full path from raw source data to the dashboard on an executive's screen: ingestion pipelines, lakehouse and warehouse layers, dimensional and semantic models, KPI definitions, and the reports built on top of them.
+I am a Senior Power BI Developer and analytics engineer with more than eight years of experience building the data and reporting that businesses use to run themselves. My work covers the full path from raw source data to the dashboard on an executive's screen: ingestion pipelines, lakehouse and warehouse layers, dimensional and semantic models, KPI definitions, and the reports built on top of them.
 
-Most of my work is on the Microsoft stack: Microsoft Fabric, Power BI, Power Query, DAX and Azure data services. I also deliver in Tableau and Looker, and I use SQL and Python every day for transformation, data quality and automation.
+Most of my work is on the Microsoft stack: Microsoft Fabric, Power BI, Power Query, DAX and Azure data services. I have also delivered in Tableau, Looker Studio and QlikView, and I use SQL and Python every day for transformation, data quality and automation.
 
 The problems I solve are the practical ones. A leadership team wants one version of revenue and margin instead of three. Sales managers need to see pipeline and conversion without waiting for a month-end spreadsheet. Operations needs to know where throughput is slipping before the customer notices. Finance needs reporting it can reconcile. I have built analytics for automotive, retail, sales, financial, customer and operational reporting, and the pattern is the same across all of them: get the definitions right, make the data reliable, and present it so the next decision is obvious.
 
@@ -25,12 +25,12 @@ The problems I solve are the practical ones. A leadership team wants one version
 
 | Area | Skills |
 |---|---|
-| **Analytics & BI** | Power BI (DAX, Power Query, semantic models, RLS, performance tuning), Tableau (LOD expressions, parameters, story points), Looker (LookML views, explores, derived tables) |
-| **Data Engineering** | Microsoft Fabric (Lakehouse, Warehouse, Data Factory, notebooks, OneLake), ETL/ELT pipeline design, lakehouse and medallion architecture, incremental loading, data-quality frameworks |
-| **Reporting** | Executive dashboards and scorecards, KPI frameworks, paginated and operational reports, reporting automation and alerting |
-| **Cloud Platforms** | Microsoft Fabric, Azure data services, AWS and Google BigQuery for analytics workloads |
-| **Programming** | SQL (CTEs, window functions, tuning), Python (pandas, PySpark, scikit-learn, automation), DAX, Power Query M |
-| **Databases** | SQL Server, Fabric Warehouse and SQL analytics endpoint, Delta Lake, SQLite and DuckDB for testing, BigQuery |
+| **Analytics & BI** | Power BI Desktop, Service and Premium (DAX, Power Query, semantic models, RLS, performance tuning), Tableau, Looker Studio, QlikView; LookML in portfolio projects |
+| **Data Engineering** | Microsoft Fabric (Lakehouse, OneLake, Dataflows Gen2, notebooks), Delta Lake, PySpark, Azure Data Factory, dbt, Hevo, ETL/ELT, full and incremental loads, data validation |
+| **Reporting** | Executive KPI dashboards, Paginated Reports (RDL), finance, sales and inventory reporting, PBIP and TMDL in Git, reporting automation |
+| **Cloud Platforms** | Microsoft Fabric, Azure (Synapse, ADLS Gen2, Key Vault, Blob Storage), GCP BigQuery, AWS S3 and Redshift |
+| **Programming** | SQL and T-SQL, Spark SQL, Python, PySpark, DAX, Power Query M, VBA, Google Apps Script |
+| **Databases** | SQL Server, MySQL, Azure Synapse Analytics, Snowflake, BigQuery, Delta Lake |
 
 ## Professional Approach
 

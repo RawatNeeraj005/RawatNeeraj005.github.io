@@ -10,9 +10,7 @@ export const metadata: Metadata = {
  * Earned certifications: replace the placeholder rows with real ones only
  * (name, issuer, date, credential URL). Leave the list empty rather than guessing.
  */
-const earned: { name: string; issuer: string; date: string; url?: string }[] = [
-  { name: '[CERTIFICATION]', issuer: '[ISSUER]', date: '[DATES]' },
-];
+const earned: { name: string; issuer: string; date: string; url?: string }[] = [];
 
 const planned = [
   {
@@ -65,6 +63,9 @@ export default function CertificationsPage() {
           <h2 id="earned-heading" className="text-2xl font-bold text-slate-900 dark:text-white">
             Earned
           </h2>
+          {earned.length === 0 && (
+            <p className="mt-3 text-sm text-slate-700 dark:text-slate-300">No certifications listed yet.</p>
+          )}
           <ul className="mt-5 space-y-3">
             {earned.map((c, i) => (
               <li key={`${c.name}-${i}`} className="rounded-lg border border-slate-200 p-4 dark:border-slate-700">

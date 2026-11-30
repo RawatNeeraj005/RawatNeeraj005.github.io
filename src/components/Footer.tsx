@@ -37,11 +37,13 @@ export default function Footer() {
                 GitHub
               </a>
             </li>
-            <li>
-              <a className={linkCls} href={site.linkedinUrl} rel="noopener noreferrer">
-                LinkedIn
-              </a>
-            </li>
+            {site.linkedinUrl && (
+              <li>
+                <a className={linkCls} href={site.linkedinUrl} rel="noopener noreferrer">
+                  LinkedIn
+                </a>
+              </li>
+            )}
             <li>
               <a className={linkCls} href={`mailto:${site.email}`}>
                 Email

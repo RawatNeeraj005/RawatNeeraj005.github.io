@@ -5,13 +5,14 @@
  */
 export const site = {
   name: 'Neeraj Rawat',
-  title: 'Senior Analytics Engineer',
-  tagline: 'Microsoft Fabric, Power BI, Tableau and Looker - from raw data to executive decisions.',
+  title: 'Senior Power BI Developer | Analytics Engineer',
+  tagline: 'Power BI, DAX, SQL and Microsoft Fabric - from raw data to executive decisions.',
   description:
-    'Portfolio of a Senior Analytics Engineer with 8+ years across Microsoft Fabric, Power BI, Tableau, Looker, SQL, Python, data engineering and executive reporting.',
+    'Portfolio of a Senior Power BI Developer and Analytics Engineer with 8+ years across Power BI, DAX, SQL, Power Query, Microsoft Fabric, Tableau, Python and executive reporting.',
   githubUsername: 'RawatNeeraj005',
-  linkedinUrl: '[LINKEDIN_URL]',
-  email: '[EMAIL]',
+  /** Leave empty to hide LinkedIn links until a profile URL is added. */
+  linkedinUrl: '',
+  email: 'neerajr.005@gmail.com',
   location: 'Chandigarh, India',
   /** Public URL of the deployed site (used in metadata only). */
   siteUrl: 'https://rawatneeraj005.github.io/portfolio-website/',

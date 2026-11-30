@@ -11,7 +11,7 @@ const channels = [
   { label: 'Email', value: site.email, href: `mailto:${site.email}`, note: 'Best for role discussions and project inquiries.' },
   { label: 'LinkedIn', value: 'LinkedIn profile', href: site.linkedinUrl, note: 'Professional background and recommendations.' },
   { label: 'GitHub', value: `github.com/${site.githubUsername}`, href: githubUrl, note: 'Source for every project on this site.' },
-];
+].filter((c) => c.href);
 
 export default function ContactPage() {
   return (

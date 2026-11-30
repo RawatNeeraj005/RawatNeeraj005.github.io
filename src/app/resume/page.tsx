@@ -38,7 +38,7 @@ export default async function ResumePage() {
       <header className="border-b border-slate-300 pb-5 dark:border-slate-700 print:border-black">
         <h1 className="text-3xl font-bold text-slate-900 dark:text-white print:text-black">{site.name}</h1>
         <p className="mt-1 text-lg text-slate-700 dark:text-slate-300 print:text-black">
-          {site.title} - Microsoft Fabric, Power BI, Tableau, Looker
+          {site.title} - Power BI, DAX, SQL, Power Query, Microsoft Fabric
         </p>
         <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm text-slate-700 dark:text-slate-300 print:text-black">
           <li>{site.location}</li>
@@ -47,11 +47,13 @@ export default async function ResumePage() {
               {site.email}
             </a>
           </li>
-          <li>
-            <a href={site.linkedinUrl} className="hover:underline">
-              LinkedIn
-            </a>
-          </li>
+          {site.linkedinUrl && (
+            <li>
+              <a href={site.linkedinUrl} className="hover:underline">
+                LinkedIn
+              </a>
+            </li>
+          )}
           <li>
             <a href={githubUrl} className="break-all hover:underline">
               {githubUrl.replace('https://', '')}
