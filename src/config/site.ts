@@ -5,10 +5,10 @@
  */
 export const site = {
   name: 'Neeraj Rawat',
-  title: 'Senior Power BI Developer | Analytics Engineer',
-  tagline: 'Power BI, DAX, SQL and Microsoft Fabric - from raw data to executive decisions.',
+  title: 'AI-Driven Data & Analytics Architect | Microsoft Fabric Specialist',
+  tagline: 'Modern data platforms, governed semantic models and AI-powered analytics - from raw data to executive decisions.',
   description:
-    'Portfolio of a Senior Power BI Developer and Analytics Engineer with 8+ years across Power BI, DAX, SQL, Power Query, Microsoft Fabric, Tableau, Python and executive reporting.',
+    'Portfolio of Neeraj Rawat, an AI-driven Data & Analytics Architect and Microsoft Fabric specialist with 8+ years across Power BI, DAX, SQL, Microsoft Fabric, Databricks, AWS, Tableau, Looker, Python and generative AI for analytics.',
   githubUsername: 'RawatNeeraj005',
   /** Leave empty to hide LinkedIn links until a profile URL is added. */
   linkedinUrl: '',
@@ -20,7 +20,10 @@ export const site = {
 };
 
 export const githubUrl = `https://github.com/${site.githubUsername}`;
-export const repoUrl = (repo: string) => `${githubUrl}/${repo}`;
+/** Official-account GitHub profile (flagship reference architectures). */
+export const officialGithubUrl = 'https://github.com/NeerajRawatDataAnalyst';
+/** A bare repo name links to this account; a full URL (e.g. an official-account repo) is used as is. */
+export const repoUrl = (repo: string) => (/^https?:\/\//.test(repo) ? repo : `${githubUrl}/${repo}`);
 
 export const nav = [
   { href: '/', label: 'Home' },
