@@ -3,7 +3,7 @@ title: "Architecture Gallery"
 repo: "architecture-gallery"
 summary: "Reference architecture diagrams in SVG and Mermaid for Fabric analytics platforms, lakehouse and medallion design, and enterprise, marketing, customer and financial analytics."
 category: "Architecture"
-order: 8
+order: 12
 stack: ["Mermaid", "SVG", "Microsoft Fabric", "Power BI", "Tableau", "Looker"]
 ---
 

@@ -3,9 +3,9 @@ title: "SQL Business Scenarios"
 repo: "sql-business-scenarios"
 summary: "Twenty business questions answered in tested SQL: cohort retention, funnel conversion, running totals, gaps and islands, slowly changing dimensions, deduplication and more."
 category: "SQL"
-order: 6
+order: 10
 diagram: "enterprise-reporting-platform.svg"
-stack: ["SQL", "SQLite", "DuckDB", "T-SQL notes", "Python test runner"]
+stack: ["SQL", "SQLite", "T-SQL notes", "Python test runner"]
 kpis: ["Cohort retention", "Funnel conversion", "Running revenue", "Month-over-month growth", "Top-N per group"]
 ---
 

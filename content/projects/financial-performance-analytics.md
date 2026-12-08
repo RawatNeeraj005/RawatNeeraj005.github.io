@@ -3,9 +3,9 @@ title: "Financial Performance Analytics"
 repo: "financial-performance-analytics"
 summary: "A finance star schema on AdventureWorks with revenue, gross profit, margin, operating profit, forecast versus actual, and product and regional performance in Power BI."
 category: "Power BI - SQL"
-order: 5
+order: 9
 diagram: "financial-analytics-platform.svg"
-stack: ["SQL Server / Fabric Warehouse", "T-SQL", "Power BI", "DAX", "Calculation Groups", "Python"]
+stack: ["SQL Server / Fabric Warehouse", "T-SQL", "Power BI", "DAX", "TMDL", "Python"]
 kpis: ["Revenue", "Gross Profit", "Gross Margin %", "Operating Profit", "Forecast vs Actual", "Product Performance", "Regional Performance"]
 ---
 

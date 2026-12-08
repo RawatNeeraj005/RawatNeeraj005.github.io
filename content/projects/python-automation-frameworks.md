@@ -3,9 +3,9 @@ title: "Python Automation Frameworks"
 repo: "python-automation-frameworks"
 summary: "Small, tested Python frameworks for the recurring work around analytics: a declarative data-quality framework, reporting automation, KPI monitoring with alerts, and reusable customer analytics."
 category: "Python"
-order: 7
+order: 11
 diagram: "medallion-architecture.svg"
-stack: ["Python", "pandas", "DuckDB", "YAML", "pytest", "Jinja2", "matplotlib"]
+stack: ["Python", "pandas", "YAML", "pytest", "openpyxl", "matplotlib"]
 kpis: ["Data-quality pass rate", "KPI threshold breaches", "Report delivery status"]
 ---
 

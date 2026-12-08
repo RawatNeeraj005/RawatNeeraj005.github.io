@@ -3,9 +3,9 @@ title: "Customer 360 Analytics"
 repo: "customer-360-analytics"
 summary: "A unified customer model in SQL, a Python churn model that scores risk segments, and Tableau and Power BI views of retention, lifetime value, revenue at risk and ARPU."
 category: "Tableau - Power BI - Python"
-order: 3
+order: 7
 diagram: "customer-analytics-platform.svg"
-stack: ["SQL", "DuckDB", "Python", "pandas", "scikit-learn", "Tableau", "Power BI", "DAX"]
+stack: ["SQL", "SQLite", "Python", "pandas", "scikit-learn", "Tableau", "Power BI", "DAX"]
 kpis: ["Retention Rate", "Churn Rate", "Customer Lifetime Value", "Risk Segments", "Revenue at Risk", "ARPU"]
 ---
 

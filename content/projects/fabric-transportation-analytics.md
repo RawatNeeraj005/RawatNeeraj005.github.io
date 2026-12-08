@@ -3,7 +3,7 @@ title: "Enterprise Transportation Analytics Platform"
 repo: "fabric-transportation-analytics"
 summary: "A Microsoft Fabric medallion lakehouse feeding a Warehouse, a Direct Lake semantic model and Power BI reporting on trip revenue, driver performance and fleet utilization."
 category: "Microsoft Fabric - Power BI"
-order: 1
+order: 5
 diagram: "fabric-analytics-platform.svg"
 stack: ["Microsoft Fabric", "Lakehouse", "PySpark", "Delta Lake", "Data Factory", "Fabric Warehouse", "T-SQL", "Power BI", "DAX", "TMDL"]
 kpis: ["Revenue", "Profit", "Trip Count", "Driver Performance", "Vehicle Utilization", "Revenue per Trip", "Peak Demand Hours"]

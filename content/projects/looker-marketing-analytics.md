@@ -3,7 +3,7 @@ title: "Looker Marketing Analytics"
 repo: "looker-marketing-analytics"
 summary: "A LookML semantic layer on Google Analytics-style event data for acquisition, funnel and channel economics: users, sessions, conversions, revenue, ROAS, CAC and multi-touch attribution."
 category: "Looker - LookML"
-order: 4
+order: 8
 diagram: "marketing-analytics-platform.svg"
 stack: ["Looker", "LookML", "BigQuery SQL", "SQL", "Python", "dbt-style staging"]
 kpis: ["Users", "Sessions", "Conversion Rate", "Revenue", "ROAS", "CAC", "Funnel Drop-off", "Attributed Revenue"]

@@ -3,7 +3,7 @@ title: "Executive Retail Analytics Platform"
 repo: "fabric-retail-analytics"
 summary: "Microsoft Fabric and Power BI on the Olist Brazilian e-commerce dataset: order economics, customer lifetime value, retention cohorts, delivery performance and RFM segmentation for an executive audience."
 category: "Microsoft Fabric - Power BI"
-order: 2
+order: 6
 diagram: "lakehouse-architecture.svg"
 stack: ["Microsoft Fabric", "Lakehouse", "PySpark", "Delta Lake", "Spark SQL", "Power BI", "DAX", "Direct Lake"]
 kpis: ["Average Order Value", "Customer Lifetime Value", "Retention Rate", "On-time Delivery %", "RFM Segments"]
