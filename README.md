@@ -26,30 +26,9 @@ The projects the site describes are portfolio reference implementations built on
 - Mermaid diagrams in Markdown (```` ```mermaid ```` fences) rendered client-side; if Mermaid cannot load, the source shows as a code block
 - GitHub Actions workflow for GitHub Pages
 
-## Set your details (one file)
+## Personal details
 
-All personal placeholders live in **`src/config/site.ts`**:
-
-```ts
-export const site = {
-  name: '[YOUR NAME]',
-  githubUsername: 'RawatNeeraj005',
-  linkedinUrl: '[LINKEDIN_URL]',
-  email: '[EMAIL]',
-  location: '[LOCATION]',
-  // ...
-};
-```
-
-Edit those values and every page, the header, footer, contact page, resume header and project repository links update. Then also replace the remaining content placeholders:
-
-- `content/pages/resume.md`: `[EMPLOYER]`, `[DATES]`, `[JOB TITLE]`, `[DEGREE]`, `[INSTITUTION]` and the placeholder bullets. Only add facts you can verify.
-- `content/pages/about.md`: `[EMPLOYER]` and `[DATES]`.
-- `src/app/certifications/page.tsx`: the `earned` array. Add only certifications you hold, with a credential URL. The "Planned / target" list is clearly labelled as not earned.
-- `LICENSE`: `[YOUR NAME]`.
-- `public/resume.pdf`: add your PDF to enable the Download PDF button (until then the resume page shows a note and a Print / Save as PDF button).
-
-Search for remaining placeholders with: `grep -rn "\[YOUR NAME\]\|\[EMPLOYER\]\|\[DATES\]\|\[CERTIFICATION\]" content src LICENSE`.
+Name, title, location and contact details live in **`src/config/site.ts`**; every page, the header, footer, contact page, resume header and repository links read from it. Projects are Markdown files in `content/projects/` (front matter: `title`, `repo`, `summary`, `category`, `order`, `stack`, `kpis`, `diagram`). `repo` is a repository name on this account or a full GitHub URL, which is how the flagship reference architectures on [NeerajRawatDataAnalyst](https://github.com/NeerajRawatDataAnalyst) are listed.
 
 ## Local development
 
