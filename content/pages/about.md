@@ -4,7 +4,9 @@ title: "About"
 
 ## Professional Summary
 
-I am a Senior Power BI Developer and analytics engineer with more than eight years of experience building the data and reporting that businesses use to run themselves. My work covers the full path from raw source data to the dashboard on an executive's screen: ingestion pipelines, lakehouse and warehouse layers, dimensional and semantic models, KPI definitions, and the reports built on top of them.
+I am a data and analytics architect, Microsoft Fabric specialist and Senior Power BI Developer with more than eight years of experience building the data and reporting that businesses use to run themselves. My work covers the full path from raw source data to the dashboard on an executive's screen: ingestion pipelines, lakehouse and warehouse layers, dimensional and semantic models, KPI definitions, and the reports built on top of them.
+
+My public work lives in two places: hands-on implementations on this GitHub account, and flagship reference architectures (Microsoft Fabric, AI-powered conversational BI, manufacturing analytics and an AWS lakehouse) on [NeerajRawatDataAnalyst](https://github.com/NeerajRawatDataAnalyst). Both are listed on the [Projects](../projects/) page.
 
 Most of my work is on the Microsoft stack: Microsoft Fabric, Power BI, Power Query, DAX and Azure data services. I have also delivered in Tableau, Looker Studio and QlikView, and I use SQL and Python every day for transformation, data quality and automation.
 
